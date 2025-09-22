@@ -1,0 +1,2 @@
+# olama
+Belajar
